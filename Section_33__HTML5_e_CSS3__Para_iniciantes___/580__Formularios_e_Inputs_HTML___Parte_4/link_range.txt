@@ -1,0 +1,2 @@
+<input type="range">
+https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/input/range
