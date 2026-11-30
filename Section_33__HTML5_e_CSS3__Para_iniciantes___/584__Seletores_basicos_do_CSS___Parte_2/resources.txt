@@ -1,0 +1,2 @@
+Next-sibling combinator
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Next-sibling_combinator

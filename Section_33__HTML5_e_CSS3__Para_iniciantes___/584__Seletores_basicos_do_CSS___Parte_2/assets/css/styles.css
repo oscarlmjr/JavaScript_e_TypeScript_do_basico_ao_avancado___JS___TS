@@ -1,0 +1,27 @@
+* {
+  margin: 5px;
+  padding: 0;
+}
+
+.pai h1+p {
+  color: red;
+}
+
+.pai p+h1 {
+  color: yellow;
+}
+
+.pai .um~.dois {
+/* .pai h1~p { */
+  color: red;
+}
+
+/* [meu-atributo] { */
+[meu-atributo="valor"] {
+  color: purple;
+}
+
+[checked] {
+  width: 50px;
+  height: 50px;
+}

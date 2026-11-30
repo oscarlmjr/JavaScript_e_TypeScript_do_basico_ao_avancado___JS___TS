@@ -1,0 +1,16 @@
+/* ul li:nth-child(3) { */
+/* ul li:nth-child(even) { */
+/* ul li:nth-child(odd) { */
+p:nth-child(odd) {
+    background-color: rebeccapurple;
+}
+
+/* ul li:nth-child(2n) { */
+p:nth-child(2n) {
+    background-color: darkturquoise;
+}
+
+/* ul li:nth-child(3n + 3) { */
+p:nth-child(3n + 3) {
+    background-color: darkred;
+}
