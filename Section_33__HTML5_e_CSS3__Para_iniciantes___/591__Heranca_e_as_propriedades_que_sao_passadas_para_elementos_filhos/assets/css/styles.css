@@ -1,0 +1,17 @@
+/* body {
+  font-family: sans-serif;
+  color: red;
+} */
+
+#texto {
+  font-family: sans-serif;
+  color: red;
+  font-size: 30px;
+}
+
+p {
+    /* font-size: initial; */
+    font-size: inherit;
+    /* color: initial; */
+    color: inherit;
+}

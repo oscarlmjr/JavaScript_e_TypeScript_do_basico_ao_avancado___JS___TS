@@ -1,0 +1,8 @@
+HTML Color Codes
+https://htmlcolorcodes.com/
+
+colors palete
+https://coolors.co/
+
+HTML HSL and HSLA Colors
+https://www.w3schools.com/html/html_colors_hsl.asp
