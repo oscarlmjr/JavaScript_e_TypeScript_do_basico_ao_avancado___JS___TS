@@ -1,0 +1,22 @@
+p {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  word-spacing: 5px;
+  line-height: 25px;
+  text-align: center;
+  font-style: italic;
+  text-indent: 50px;
+  /* text-shadow: 2px 0 0 red; */
+  /* text-shadow: -2px 0 0 red; */
+  /* text-shadow: -2px 1px 0 red; */
+  text-shadow: -2px -1px 1px red;
+  /* text-transform: lowercase; */
+  /* text-transform: uppercase; */
+  text-transform: capitalize;
+  /* text-decoration: overline; */
+  /* text-decoration: line-through; */
+  /* text-decoration: underline; */
+  /* text-decoration: overline underline; */
+  /* text-decoration: line-through overline underline; */
+}
