@@ -1,37 +1,16 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+* {  margin: 0;  padding: 0;  box-sizing: border-box;}
 
-body {
-  font-size: 24px;
-}
+/* body {  font-size: 24px;}
 
-p {
-  margin: 0 0 20px;
-}
+p {  margin: 0 0 20px;} */
 
-.two-columns {
-  display:flex
-}
+.two-columns {  display:flex}
 
-.two-columns .col {
-  display: flex;
-  flex-direction: column;
-  background: lawngreen;
-  margin: 15px;
-  padding: 30px;
-}
+.two-columns .col {  display: flex;   flex-direction: column; 
+  background: lawngreen;    margin: 15px;  
+  padding: 30px;}
 
-.gallery {
-  flex-flow: row wrap;
-  display: flex;
-}
+.gallery {  flex-flow: row wrap;  display: flex;}
 
-.galleryv.img {
-  flex: 1 0 20%;
-  height: 50px;
-  background: blue;
-  margin: 10px;
-}
+.gallery .img {  flex: 1 0 20%;  height: 50px;
+  background: blue;  margin: 10px;}
