@@ -1,0 +1,9 @@
+CodePen
+Simple Landing Page
+https://codepen.io/luizomf/full/KKNwMeG
+
+landing-page-cursojs
+https://github.com/luizomf/landing-page-cursojs
+
+SVG Background
+https://www.svgbackgrounds.com/#confetti-doodles

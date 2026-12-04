@@ -23,7 +23,7 @@ git push --set-upstream origin main
 git submodule deinit Section_34__landing_page_cursojs
 git rm --cached Section_34__landing_page_cursojs
 rm -rf .git/modules/Section_34__landing_page_cursojs
-git config --remove-section submodule.Section_34__landing_page_cursojs
+**git config --remove-section submodule.Section_34__landing_page_cursojs
 **************remover a seção/entrada do submodule do arquivo .gitmodules
 git config -f .gitmodules --remove-section submodule.Section_34__landing_page_cursojs
 !!!rm -rf .gitmodules (na raiz)!!!

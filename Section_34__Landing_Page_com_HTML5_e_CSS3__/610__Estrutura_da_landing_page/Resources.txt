@@ -1,0 +1,13 @@
+landing-page-cursojs
+https://github.com/luizomf/landing-page-cursojs/commit/185c0bc9daa4fcf1cb213ea70ffe4d722c326e28
+
+Google Fonts
+https://fonts.google.com/
+
+CodePen Home
+Simple Landing Page
+https://codepen.io/luizomf/pen/KKNwMeG
+
+SVG Backgrounds
+https://www.svgbackgrounds.com/set/free-svg-backgrounds-and-patterns/
+<a href="https://www.svgbackgrounds.com/set/free-svg-backgrounds-and-patterns/">Free SVG Backgrounds and Patterns by SVGBackgrounds.com</a>

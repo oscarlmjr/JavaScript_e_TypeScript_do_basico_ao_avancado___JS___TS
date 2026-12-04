@@ -1,0 +1,8 @@
+landing-page-cursojs
+https://github.com/luizomf/landing-page-cursojs/commit/31010d033c30e279ef35f9e866f092716b0592aa
+
+Web Accessibility Checker
+https://websiteaccessibilitychecker.com/checker/index.php
+
+Validador HTML
+https://validator.w3.org/nu/#textarea
