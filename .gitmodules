@@ -7,3 +7,6 @@
 [submodule "Section_29__blog-strapi"]
 	path = Section_29__blog-strapi
 	url = git@github.com:oscarlmjr/JS_TS_Section_29_blog-strapi.git
+[submodule "Section_34__landing_page_cursojs"]
+	path = Section_34__landing_page_cursojs
+	url = git@github.com:oscarlmjr/JS_TS_Section_34_landing_page_cursojs.git

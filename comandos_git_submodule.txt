@@ -10,22 +10,22 @@ git status > git add . > git commit -m 'Adicionando arquivos e submodule'
 git push --set-upstream origin main >> origin main >> --force
 git pull origin main >> --allow-unrelated-histories
 cd ..
-**repositórios sem alterações > apagar index
-git submodule add git@github.com:oscarlmjr/JS_TS_Seciton_18_TypeScript.git (ESPAÇO) Section_18_TypeScript
+**repositórios com alterações > remover submodule do index
+git submodule add git@github.com:oscarlmjr/JS_TS_Section_34_landing_page_cursojs.git   Section_34__landing_page_cursojs
 git submodule status
-git submodule set-url Section_15__api_rest git@github.com:oscarlmjr/JS_Section_15_api_rest.git
+git submodule set-url Section_34__landing_page_cursojs     git@github.com:oscarlmjr/JS_TS_Section_34_landing_page_cursojs.git
 git submodule sync --recursive
 git status > git add .gitmodules > git commit -m 'Adicionando arquivos e submodule'
 git push --set-upstream origin main
 
 
 **************remover submodule do index
-git submodule deinit Section_15__api_rest
-git rm --cached Section_15__api_rest
-rm -rf .git/modules/Section_15__api_rest 
-git config --remove-section submodule.Section_15__api_rest
+git submodule deinit Section_34__landing_page_cursojs
+git rm --cached Section_34__landing_page_cursojs
+rm -rf .git/modules/Section_34__landing_page_cursojs
+git config --remove-section submodule.Section_34__landing_page_cursojs
 **************remover a seção/entrada do submodule do arquivo .gitmodules
-git config -f .gitmodules --remove-section submodule.JS_TS_Seciton_18_TypeScript
+git config -f .gitmodules --remove-section submodule.Section_34__landing_page_cursojs
 !!!rm -rf .gitmodules (na raiz)!!!
 
 
